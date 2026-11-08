@@ -1,5 +1,7 @@
 # Sony-Xperia-L1-Optimizing
 
+![Sony Xperia L1](./images/sonyl1.jpg)
+
 ## What Is Sony Xperia L1?
 
 * Sony Xperia L1 is an entry-level Android smartphone manufactured by Sony Mobile Communications. It was announced in March 2017 and released in June 2017 as a successor to the Xperia E5.
@@ -182,3 +184,5 @@ Then Press into Install Below for more better flashing:
 4. Wipe ART/Dalvik
 
 5. It Can Take Long to boot...
+
+Please be cautious these are **CONFIRMED** on G3311 Variant
