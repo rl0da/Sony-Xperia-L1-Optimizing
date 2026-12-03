@@ -189,7 +189,18 @@ Please be cautious these are **CONFIRMED** on G3311 Variant
 
 * I Dont have any screenshots from LOS 14.1 but i have but i do have Screenshots from Resurrection Remix 5.8.5
 
+Home Page
+
 <img src="screenshots from RR 5.8.5/Screenshots (1).png" width="250" />
+
+Android 7.1.2
+
 <img src="screenshots from RR 5.8.5/Screenshots (2).png" width="250" />
+
+Build Status
+
 <img src="screenshots from RR 5.8.5/Screenshots (3).png" width="250" />
+
+Usage
+
 <img src="screenshots from RR 5.8.5/Screenshots (4).png" width="250" />
